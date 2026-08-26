@@ -13,7 +13,7 @@ digitek/
 ├── ircodefinder/
 │   └── ircodefinder_digitek dpl011.csv
 ├── irblaster/
-│   └── irblaster_backup_1787742015488.json
+│   └── irblaster_digitek dpl011.json
 ├── LICENSE
 └── README.md
 ```
@@ -21,7 +21,7 @@ digitek/
 | Folder / File | Description |
 | :--- | :--- |
 | [`ircodefinder/ircodefinder_digitek dpl011.csv`](ircodefinder/ircodefinder_digitek%20dpl011.csv) | Formatted CSV database of IR codes for **Digitek DPL-011** featuring enhanced button naming and functional color coding. |
-| [`irblaster/irblaster_backup_1787742015488.json`](irblaster/irblaster_backup_1787742015488.json) | Backup remote configuration file for IR Blaster applications updated with actual Digitek DPL-011 button codes and timing metadata. |
+| [`irblaster/irblaster_digitek dpl011.json`](irblaster/irblaster_digitek dpl011.json) | Backup remote configuration file for IR Blaster applications updated with actual Digitek DPL-011 button codes and timing metadata. |
 
 > **Note on Compatibility:** These codes were verified on the **Digitek DPL-011** LED Panel Light. They should also work with other Digitek DPL models that feature an IR remote receiver, but have not been explicitly tested on all variants.
 
@@ -55,7 +55,7 @@ The **Digitek DPL-011** LED Light Panel uses the standard **NEC** IR Protocol (A
 5. Select the CSV file to load the custom button layout and colors.
 
 ### 2. IR Blaster App (JSON Restore)
-1. Copy [`irblaster/irblaster_backup_1787742015488.json`](irblaster/irblaster_backup_1787742015488.json) to your smartphone.
+1. Copy [`irblaster/irblaster_digitek dpl011.json`](irblaster/irblaster_digitek dpl011.json) to your smartphone.
 2. Open **IR Blaster**.
 3. Select **Settings** -> **Restore Backup**.
 4. Select the JSON file to restore the Digitek DPL-011 remote profile.
