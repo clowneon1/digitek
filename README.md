@@ -34,14 +34,14 @@ The **Digitek DPL-011** LED Light Panel uses the standard **NEC** IR Protocol (A
 | ID | Button Label | Hex Code | Decimal Code | Protocol | Color Code | Function Description |
 | :-: | :--- | :-: | :-: | :-: | :--- | :--- |
 | `1` | **Power** | `01FE807F` | `33456255` | NEC | `Red` | Powers light panel ON / OFF |
-| `5` | **Night Mode** | `01FEA05F` | `33464415` | NEC | `Purple` | Toggles low brightness night light mode |
-| `15` | **Brightness -** | `01FE7887` | `33454215` | NEC | `Orange` | Decreases light output intensity |
-| `14` | **Brightness +** | `01FE48B7` | `33441975` | NEC | `Yellow` | Increases light output intensity |
-| `16` | **Bright Mode Cycle** | `01FEFF00` | `33488640` | NEC | `Green` | Cycles through brightness preset modes |
-| `4` | **Section** | `01FE609F` | `33448095` | NEC | `Blue` | Toggles light section / channel group |
-| `3` | **Color Temp -** | `01FEC03F` | `33472575` | NEC | `Orange` | Shifts color temperature towards Warm |
-| `2` | **Color Temp +** | `01FE40BF` | `33439935` | NEC | `Cyan` | Shifts color temperature towards Cool Daylight |
-| `6` | **Auxiliary** | `01FE58A7` | `33446055` | NEC | `Grey` | Auxiliary function toggle |
+| `5` | **Night Mode** | `01FEA05F` | `33464415` | NEC | `Default` | Toggles low brightness night light mode |
+| `15` | **Brightness -** | `01FE7887` | `33454215` | NEC | `Default` | Decreases light output intensity |
+| `14` | **Brightness +** | `01FE48B7` | `33441975` | NEC | `Default` | Increases light output intensity |
+| `16` | **Bright Mode Cycle** | `01FEFF00` | `33488640` | NEC | `Default` | Cycles through brightness preset modes |
+| `4` | **Section** | `01FE609F` | `33448095` | NEC | `Default` | Toggles light section / channel group |
+| `3` | **Color Temp -** | `01FEC03F` | `33472575` | NEC | `Default` | Shifts color temperature towards Warm |
+| `2` | **Color Temp +** | `01FE40BF` | `33439935` | NEC | `Default` | Shifts color temperature towards Cool Daylight |
+| `6` | **Auxiliary** | `01FE58A7` | `33446055` | NEC | `Default` | Auxiliary function toggle |
 
 ---
 

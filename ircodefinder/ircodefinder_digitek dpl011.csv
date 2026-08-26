@@ -1,9 +1,9 @@
 1;Digitek DPL-011;Power;01FE807F;0;false;NEC;Red;2
-5;Digitek DPL-011;Night Mode;01FEA05F;1;false;NEC;Purple;2
-15;Digitek DPL-011;Brightness -;01FE7887;2;false;NEC;Orange;2
-14;Digitek DPL-011;Brightness +;01FE48B7;3;false;NEC;Yellow;2
-16;Digitek DPL-011;Bright Mode Cycle;01FEFF00;4;false;NEC;Green;2
-4;Digitek DPL-011;Section;01FE609F;5;false;NEC;Blue;2
-3;Digitek DPL-011;Color Temp -;01FEC03F;6;false;NEC;Orange;2
-2;Digitek DPL-011;Color Temp +;01FE40BF;7;false;NEC;Cyan;2
-6;Digitek DPL-011;Auxiliary;01FE58A7;8;false;NEC;Grey;2
+5;Digitek DPL-011;Night Mode;01FEA05F;1;false;NEC;Default;2
+15;Digitek DPL-011;Brightness -;01FE7887;2;false;NEC;Default;2
+14;Digitek DPL-011;Brightness +;01FE48B7;3;false;NEC;Default;2
+16;Digitek DPL-011;Bright Mode Cycle;01FEFF00;4;false;NEC;Default;2
+4;Digitek DPL-011;Section;01FE609F;5;false;NEC;Default;2
+3;Digitek DPL-011;Color Temp -;01FEC03F;6;false;NEC;Default;2
+2;Digitek DPL-011;Color Temp +;01FE40BF;7;false;NEC;Default;2
+6;Digitek DPL-011;Auxiliary;01FE58A7;8;false;NEC;Default;2
